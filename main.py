@@ -1,2 +1,3 @@
-print("Hello world hai")
-print("ram")
+print("Hello world Hello")
+print("ram and sita")
+
